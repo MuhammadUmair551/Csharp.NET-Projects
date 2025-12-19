@@ -1,0 +1,21 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container mt-4">
+
+    <div class="card shadow">
+        <div class="card-body">
+            <h2 class="mb-3">Background Stock Checker</h2>
+
+            <p class="lead">
+                Last Stock Check Time:
+                <strong>@ViewBag.LastCheck</strong>
+            </p>
+
+            <a class="btn btn-primary" href="/Stock/Index">Go to Stock Page</a>
+        </div>
+    </div>
+
+</div>
+

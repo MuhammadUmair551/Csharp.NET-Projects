@@ -1,0 +1,23 @@
+﻿@* @using Background_Stock_Checker___Logger.Models
+@model List<Product> *@
+@model string[]
+<div class="container mt-4">
+    <h2>Application Logs</h2>
+
+    <table class="table table-hover mt-3">
+        <thead class="table-dark">
+            <tr>
+                <th>Log Message</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var line in Model)
+            {
+                <tr>
+                    <td>@line</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

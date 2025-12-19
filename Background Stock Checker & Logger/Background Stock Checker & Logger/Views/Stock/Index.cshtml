@@ -1,0 +1,35 @@
+﻿@using Background_Stock_Checker___Logger.Models
+@model List<Product>
+
+<div class="container mt-4">
+
+    <h2>Stock List</h2>
+
+    @if (TempData["Msg"] != null)
+    {
+        <div class="alert alert-success">@TempData["Msg"]</div>
+    }
+
+    <table class="table table-bordered table-striped mt-3">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Quantity</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var p in Model)
+            {
+                <tr class="@(p.Quantity < 3 ? "table-danger" : "")">
+                    <td>@p.Id</td>
+                    <td>@p.Name</td>
+                    <td>@p.Quantity</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <a class="btn btn-warning" href="/Stock/ManualCheck">Run Manual Stock Check</a>
+
+</div>
